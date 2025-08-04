@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "833122936060",
+    "project_id": "fir-nodejspushnotification",
+    "storage_bucket": "fir-nodejspushnotification.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:833122936060:android:fb3e1d87fb3ba397bca379",
+        "android_client_info": {
+          "package_name": "com.example.push_notification_testing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS-fB4zvJnzEKVuiyGiqIUsoPb9RjPzTo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
